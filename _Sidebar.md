@@ -1,0 +1,5 @@
+* [Home](https://github.com/LeBazza/DeltaCore/wiki)
+* [Setup](https://github.com/LeBazza/DeltaCore/wiki/Setup)
+* [Usage](https://github.com/LeBazza/DeltaCore/wiki/Usage)
+  * [Commands](https://github.com/LeBazza/DeltaCore/wiki/Commands)
+  * [Permissions](https://github.com/LeBazza/DeltaCore/wiki/Permissions)
